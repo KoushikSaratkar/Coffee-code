@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">☕ CoffeeHouse</div>
+    <button id="logout-btn">Logout</button>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="search.html">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html"><button class="login-btn">Login</button></a>
+    </div>
+  </nav>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Search your favorite coffee...">
+  </div>
+
+  <!-- Coffee Cards -->
+  <div class="card-container"  id="card-container">
+    <!-- <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+     <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+     <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Cappuccino</h3>
+        <p>Rich espresso with foamed milk.</p>
+        <div class="price">₹200</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+      <img src="image/latte.jpg" alt="Americano">
+      <div class="card-body">
+        <h3>Americano</h3>
+        <p>Espresso topped with hot water.</p>
+        <div class="price">₹150</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+      <img src="image/latte.jpg" alt="Mocha">
+      <div class="card-body">
+        <h3>Mocha</h3>
+        <p>Chocolate, espresso & milk.</p>
+        <div class="price">₹220</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+      <img src="image/latte.jpg" alt="Espresso">
+      <div class="card-body">
+        <h3>Espresso</h3>
+        <p>Strong & bold single shot.</p>
+        <div class="price">₹120</div>
+      </div>
+    </div>
+    </a>
+    
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+     <div class="card">
+      <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+      <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+    </a>
+
+     <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg"> 
+    <div class="card">
+      <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+    </a>
+
+    <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg">
+    <div class="card">
+     <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+    </a>
+
+     <a href="details.html?name=Classic%20Latte&description=Smooth%20espresso%20with%20steamed%20milk.&price=180&image=image/latte.jpg"> 
+    <div class="card">
+      <img src="image/latte.jpg" alt="Latte">
+      <div class="card-body">
+        <h3>Classic Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <div class="price">₹180</div>
+      </div>
+    </div>
+</a>-->
+
+<script>
+  // Sample product data
+  const products = [
+    {
+      name: "Classic Latte",
+      description: "Smooth espresso with steamed milk.",
+      price: 180,
+      image: "image/latte.jpg"
+    },
+    {
+      name: "Mocha",
+      description: "Chocolate, espresso and milk.",
+      price: 220,
+      image: "image/latte.jpg"
+    },
+    {
+      name: "Espresso",
+      description: "Strong and bold single shot.",
+      price: 120,
+      image: "image/latte.jpg"
+    },
+    {
+      name: "Cappuccino",
+      description: "Rich espresso with foamed milk.",
+      price: 200,
+      image: "image/latte.jpg"
+    }
+  ];
+
+  const container = document.getElementById("card-container");
+
+  products.forEach((product, index) => {
+    const card = document.createElement("div");
+    card.className = "card";
+    card.innerHTML = `
+      <img src="${product.image}" alt="${product.name}">
+      <div class="card-body">
+        <h3>${product.name}</h3>
+        <p>${product.description}</p>
+        <div class="price">₹${product.price}</div>
+      </div>
+    `;
+
+    // Add click event to open details page and pass data
+    card.addEventListener("click", () => {
+      localStorage.setItem("selectedProduct", JSON.stringify(product));
+      window.location.href = "details.html";
+    });
+
+    container.appendChild(card);
+  });
+</script>
+
+    
+</div> 
+
+
+
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>☕ CoffeeHouse</h3>
+      <p>Your daily dose of caffeine with quality and comfort. We serve happiness in every cup!</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Instagram</a> <i class="fab fa-instagram"></i></li>
+        <li><a href="#">Facebook</a> <i class="fab fa-facebook-f"></i></li>
+        <li><a href="#">Twitter</a> <i class="fab fa-twitter"></i></li>
+       
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@coffeehouse.com</p>
+      <p>Phone: +91 98765 XXXXX</p>
+      <p>Location: Mumbai, India</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 CoffeeHouse. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
+
+
+

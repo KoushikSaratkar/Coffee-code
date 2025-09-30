@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">☕ CoffeeHouse</div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="search.html">Menu</a>
+     <a href="cart.html">Cart</a>
+    </div>
+  </nav>
+
+  <!-- Coffee Details Section -->
+  <div class="details-container">
+    <img id="coffee-img" src="image/latte.jpg" alt="Coffee">
+    <div class="details-info">
+      <h2 id="coffee-name">Classic Latte</h2>
+      <p id="coffee-description">Smooth espresso with steamed milk.</p>
+      <div class="price" id="coffee-price">₹180</div>
+    </div>
+    <button id="add-to-cart" class="login-btn" style="margin-top: 20px;">Add to Cart</button>
+  </div>
+
+</body>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const product = JSON.parse(localStorage.getItem("selectedProduct"));
+
+    if (product) {
+      document.getElementById('coffee-name').textContent = product.name;
+      document.getElementById('coffee-description').textContent = product.description;
+      document.getElementById('coffee-price').textContent = '₹' + product.price;
+      document.getElementById('coffee-img').src = product.image;
+
+      // Add to Cart Logic
+      document.getElementById("add-to-cart").addEventListener("click", () => {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  // Check if product already exists in cart
+  const existingIndex = cart.findIndex(item => item.name === product.name);
+
+  if (existingIndex !== -1) {
+    // Increase quantity
+    cart[existingIndex].quantity += 1;
+  } else {
+    // Add new product with quantity = 1
+    cart.push({...product, quantity: 1});
+  }
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert(`${product.name} added to cart!`);
+});
+
+
+    } else {
+      document.querySelector('.details-container').innerHTML = "<p>Product not found. Go back to menu.</p>";
+    }
+  });
+</script>
+
+
+</html>
